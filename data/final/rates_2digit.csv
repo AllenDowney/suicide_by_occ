@@ -1,0 +1,23 @@
+mcod_code,soc_description,total_suic,men_suic,women_suic,rate_total,rate_men,rate_women
+01,Management,3677,3091,586,17.59,25.46,6.68
+02,Business & Financial Operations,1256,883,373,13.03,19.91,7.17
+03,Computer & Mathematical,1047,947,100,16.1,19.92,5.72
+04,Architecture & Engineering,1108,1055,53,30.76,35.15,8.8
+05,"Life, Physical, & Social Science",400,313,87,21.39,33.33,9.33
+06,Community & Social Services,435,238,197,15.11,27.23,9.83
+07,Legal,318,218,100,16.76,23.96,10.12
+08,"Education, Training, & Library",909,507,402,9.67,19.8,5.88
+09,"Arts, Design, Entertainment, Sports, & Media",1101,800,301,31.66,44.25,18.02
+10,Healthcare Practitioners & Technical,1590,751,839,15.74,30.82,10.95
+11,Healthcare Support,835,252,583,16.3,31.27,13.5
+12,Protective Service,1324,1196,128,42.64,50.74,17.11
+13,Food Preparation & Serving Related,1606,1153,453,19.61,30.54,10.26
+14,Building & Grounds Cleaning & Maintenance,1482,1292,190,26.78,40.3,8.16
+15,Personal Care & Service,777,407,370,18.41,38.32,11.72
+16,Sales & Related,3146,2439,707,21.96,33.17,10.14
+17,Office & Administrative Support,2028,1025,1003,12.71,22.33,8.83
+18,"Farming, Fishing, & Forestry",367,344,23,37.18,47.78,8.61
+19,Construction & Extraction,5633,5552,81,66.61,68.6,22.25
+20,"Installation, Maintenance, & Repair",2613,2580,33,53.53,55.14,16.26
+21,Production,2985,2744,241,36.05,47.31,9.72
+22,Transportation & Material Moving,4593,4268,325,39.24,46.38,12.98
