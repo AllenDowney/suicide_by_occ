@@ -4,11 +4,11 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 0040,Advertising And Promotions Managers,4.0,3.0,13.72,11.92,16.17,8.75,7.77,10.0
 0051,Marketing Managers,20.0,17.0,8.46,8.03,8.95,4.01,3.88,4.15
 0052,Sales Managers,90.0,13.0,22.82,22.08,23.62,6.24,5.94,6.58
-0060,Public Relations And Fundraising Managers,3.0,,7.47,6.78,8.32,,,
+0060,Public Relations And Fundraising Managers,3.0,NA,7.47,6.78,8.32,NA,NA,NA
 0102,Facilities Managers,25.0,1.0,24.3,22.87,25.91,3.44,3.01,4.01
 0110,Computer And Information Systems Managers,97.0,20.0,20.88,20.24,21.56,11.46,10.9,12.09
 0120,Financial Managers,125.0,43.0,18.93,18.38,19.51,5.17,5.05,5.31
-0135,Compensation And Benefits Managers,,2.0,,,,11.06,9.61,13.04
+0135,Compensation And Benefits Managers,NA,2.0,NA,NA,NA,11.06,9.61,13.04
 0136,Human Resources Managers,9.0,15.0,13.8,12.63,15.2,6.76,6.46,7.09
 0137,Training And Development Managers,5.0,2.0,14.01,12.24,16.36,4.74,4.25,5.36
 0140,Industrial Production Managers,67.0,3.0,27.5,26.45,28.65,3.66,3.42,3.94
@@ -16,9 +16,9 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 0160,"Transportation, Storage, And Distribution Managers",90.0,8.0,32.75,31.35,34.29,9.48,8.85,10.22
 0205,"Farmers, Ranchers, And Other Agricultural Managers",385.0,25.0,79.6,77.39,81.94,28.37,26.69,30.27
 0220,Construction Managers,508.0,7.0,48.05,47.02,49.13,6.17,5.77,6.63
-0300,Architectural And Engineering Managers,13.0,,6.4,6.11,6.72,,,
+0300,Architectural And Engineering Managers,13.0,NA,6.4,6.11,6.72,NA,NA,NA
 0310,Food Service Managers,204.0,75.0,41.66,40.41,42.99,15.0,14.52,15.51
-0325,Funeral Home Managers,1.0,,18.54,14.92,24.49,,,
+0325,Funeral Home Managers,1.0,NA,18.54,14.92,24.49,NA,NA,NA
 0335,Entertainment And Recreation Managers,19.0,4.0,48.68,43.06,56.01,14.52,12.8,16.77
 0340,Lodging Managers,23.0,10.0,34.73,31.79,38.27,14.36,13.27,15.63
 0350,Medical And Health Services Managers,51.0,48.0,23.28,22.09,24.6,7.9,7.67,8.15
@@ -28,7 +28,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 0426,"Personal Service Managers, All Other",14.0,2.0,65.68,55.89,79.63,3.53,3.23,3.88
 0440,"Managers, All Other",748.0,149.0,26.1,25.8,26.41,7.92,7.8,8.04
 0500,"Agents And Business Managers Of Artists, Performers, And Athletes",8.0,4.0,26.98,23.56,31.57,16.57,14.6,19.17
-0510,"Buyers And Purchasing Agents, Farm Products",3.0,,37.62,31.5,46.7,,,
+0510,"Buyers And Purchasing Agents, Farm Products",3.0,NA,37.62,31.5,46.7,NA,NA,NA
 0520,"Wholesale And Retail Buyers, Except Farm Products",27.0,7.0,25.58,23.87,27.55,6.39,5.92,6.94
 0530,"Purchasing Agents, Except Wholesale, Retail, And Farm Products",30.0,13.0,19.76,18.67,20.98,7.67,7.32,8.05
 0540,"Claims Adjusters, Appraisers, Examiners, And Investigators",35.0,15.0,23.28,22.05,24.66,6.49,6.19,6.83
@@ -51,7 +51,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 0845,Financial And Investment Analysts,37.0,5.0,17.68,16.88,18.57,3.17,2.99,3.37
 0850,Personal Financial Advisors,68.0,23.0,21.25,20.54,22.0,14.21,13.49,15.01
 0860,Insurance Underwriters,9.0,4.0,16.91,15.51,18.58,4.73,4.37,5.16
-0900,Financial Examiners,2.0,,19.5,16.04,24.84,,,
+0900,Financial Examiners,2.0,NA,19.5,16.04,24.84,NA,NA,NA
 0910,Credit Counselors And Loan Officers,46.0,23.0,30.02,28.23,32.05,12.38,11.76,13.07
 0930,"Tax Examiners And Collectors, And Revenue Agents",6.0,2.0,23.31,20.76,26.56,4.66,4.17,5.3
 0940,Tax Preparers,10.0,8.0,23.08,20.78,25.94,11.95,11.07,12.98
@@ -61,15 +61,15 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 1007,Information Security Analysts,27.0,3.0,15.39,14.62,16.25,7.51,6.79,8.4
 1010,Computer Programmers,145.0,8.0,61.46,58.79,64.38,14.0,12.83,15.4
 1021,Software Developers,236.0,23.0,13.34,13.12,13.57,5.7,5.51,5.91
-1022,Software Quality Assurance Analysts And Testers,6.0,,10.25,9.43,11.24,,,
-1031,Web Developers,6.0,,8.68,8.11,9.33,,,
+1022,Software Quality Assurance Analysts And Testers,6.0,NA,10.25,9.43,11.24,NA,NA,NA
+1031,Web Developers,6.0,NA,8.68,8.11,9.33,NA,NA,NA
 1032,Web And Digital Interface Designers,12.0,4.0,31.94,28.29,36.67,10.46,9.37,11.85
 1050,Computer Support Specialists,34.0,6.0,6.86,6.64,7.1,3.58,3.37,3.81
 1065,Database Administrators And Architects,10.0,1.0,8.65,8.12,9.25,1.95,1.78,2.15
 1105,Network And Computer Systems Administrators,35.0,3.0,18.77,17.92,19.7,8.58,7.66,9.74
-1106,Computer Network Architects,20.0,,18.86,17.57,20.36,,,
+1106,Computer Network Architects,20.0,NA,18.86,17.57,20.36,NA,NA,NA
 1108,"Computer Occupations, All Other",288.0,20.0,41.28,40.31,42.29,8.8,8.44,9.19
-1200,Actuaries,4.0,,13.39,11.93,15.26,,,
+1200,Actuaries,4.0,NA,13.39,11.93,15.26,NA,NA,NA
 1210,Mathematicians,2.0,1.0,60.73,43.56,100.29,78.68,47.88,220.44
 1220,Operations Research Analysts,17.0,6.0,17.65,16.65,18.78,6.17,5.76,6.63
 1230,Statisticians,2.0,1.0,7.51,6.61,8.68,4.4,3.93,4.99
@@ -77,63 +77,63 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 1306,Landscape Architects,8.0,1.0,36.56,31.95,42.72,7.05,6.12,8.31
 1310,"Surveyors, Cartographers, And Photogrammetrists",41.0,1.0,151.59,136.16,170.96,15.36,12.17,20.8
 1320,Aerospace Engineers,52.0,2.0,37.16,35.25,39.28,8.87,7.8,10.29
-1330,Agricultural Engineers,3.0,,90.42,68.82,131.77,,,
+1330,Agricultural Engineers,3.0,NA,90.42,68.82,131.77,NA,NA,NA
 1340,Bioengineers And Biomedical Engineers,13.0,2.0,81.43,68.05,101.35,28.97,23.64,37.41
 1350,Chemical Engineers,33.0,4.0,50.66,47.09,54.82,21.98,19.13,25.81
 1360,Civil Engineers,142.0,7.0,32.08,31.12,33.1,8.25,7.79,8.78
 1400,Computer Hardware Engineers,38.0,2.0,74.76,68.06,82.92,18.39,15.0,23.75
 1410,Electrical And Electronics Engineers,123.0,4.0,48.08,46.07,50.27,14.25,12.66,16.3
 1420,Environmental Engineers,5.0,1.0,19.86,17.55,22.88,8.49,7.19,10.34
-1440,Marine Engineers And Naval Architects,8.0,,64.84,55.55,77.85,,,
+1440,Marine Engineers And Naval Architects,8.0,NA,64.84,55.55,77.85,NA,NA,NA
 1450,Materials Engineers,15.0,1.0,30.11,27.4,33.42,8.62,7.22,10.69
 1460,Mechanical Engineers,113.0,1.0,34.21,32.81,35.73,2.64,2.39,2.94
-1500,"Mining And Geological Engineers, Including Mining Safety Engineers",5.0,,74.49,59.59,99.34,,,
+1500,"Mining And Geological Engineers, Including Mining Safety Engineers",5.0,NA,74.49,59.59,99.34,NA,NA,NA
 1510,Nuclear Engineers,4.0,1.0,48.69,38.75,65.46,113.12,68.52,324.14
-1520,Petroleum Engineers,15.0,,80.64,69.72,95.62,,,
+1520,Petroleum Engineers,15.0,NA,80.64,69.72,95.62,NA,NA,NA
 1530,"Engineers, All Other",148.0,6.0,25.57,24.83,26.36,5.59,5.2,6.04
-1541,Architectural And Civil Drafters,1.0,,2.39,2.16,2.68,,,
+1541,Architectural And Civil Drafters,1.0,NA,2.39,2.16,2.68,NA,NA,NA
 1545,Other Drafters,41.0,5.0,54.7,50.57,59.56,28.37,24.51,33.68
 1551,Electrical And Electronic Engineering Technologists And Technicians,88.0,3.0,90.48,84.1,97.9,30.33,25.01,38.54
 1555,"Other Engineering Technologists And Technicians, Except Drafters",65.0,3.0,16.93,16.33,17.57,2.86,2.66,3.08
-1560,Surveying And Mapping Technicians,10.0,,14.26,12.99,15.8,,,
+1560,Surveying And Mapping Technicians,10.0,NA,14.26,12.99,15.8,NA,NA,NA
 1600,Agricultural And Food Scientists,35.0,3.0,156.08,138.85,178.18,21.13,18.31,24.99
 1610,Biological Scientists,29.0,6.0,56.03,52.1,60.59,11.21,10.28,12.31
-1640,Conservation Scientists And Foresters,22.0,,99.05,87.15,114.7,,,
+1640,Conservation Scientists And Foresters,22.0,NA,99.05,87.15,114.7,NA,NA,NA
 1650,Medical Scientists,20.0,11.0,27.87,25.86,30.22,10.46,9.81,11.2
-1700,Astronomers And Physicists,6.0,,37.06,31.71,44.59,,,
-1710,Atmospheric And Space Scientists,5.0,,50.75,41.87,64.43,,,
+1700,Astronomers And Physicists,6.0,NA,37.06,31.71,44.59,NA,NA,NA
+1710,Atmospheric And Space Scientists,5.0,NA,50.75,41.87,64.43,NA,NA,NA
 1720,Chemists And Materials Scientists,35.0,3.0,50.11,46.29,54.63,7.52,6.77,8.46
 1745,"Environmental Scientists And Specialists, Including Health",12.0,2.0,41.8,37.62,47.03,8.16,7.27,9.28
 1750,"Geoscientists And Hydrologists, Except Geographers",18.0,4.0,55.6,50.1,62.45,36.0,30.74,43.43
 1760,"Physical Scientists, All Other",13.0,7.0,5.71,5.47,5.96,3.6,3.44,3.77
 1800,Economists,7.0,2.0,26.59,23.41,30.76,14.21,11.96,17.52
 1821,Clinical And Counseling Psychologists,4.0,2.0,55.57,44.13,75.03,12.51,10.71,15.05
-1822,School Psychologists,,1.0,,,,1.89,1.73,2.07
+1822,School Psychologists,NA,1.0,NA,NA,NA,1.89,1.73,2.07
 1825,Other Psychologists,15.0,18.0,29.76,27.26,32.76,13.47,12.64,14.42
-1830,Sociologists,,3.0,,,,272.48,171.98,655.6
+1830,Sociologists,NA,3.0,NA,NA,NA,272.48,171.98,655.6
 1840,Urban And Regional Planners,7.0,2.0,29.4,25.4,34.9,11.02,9.63,12.87
 1860,Miscellaneous Social Scientists And Related Workers,7.0,8.0,24.42,21.74,27.86,25.23,22.39,28.88
 1900,Agricultural And Food Science Technicians,10.0,1.0,38.43,33.93,44.32,6.68,5.72,8.03
 1910,Biological Technicians,1.0,1.0,5.51,4.69,6.68,7.13,6.16,8.46
-1920,Chemical Technicians,16.0,,36.32,32.61,40.99,,,
-1940,Nuclear Technicians,1.0,,37.88,28.64,55.93,,,
+1920,Chemical Technicians,16.0,NA,36.32,32.61,40.99,NA,NA,NA
+1940,Nuclear Technicians,1.0,NA,37.88,28.64,55.93,NA,NA,NA
 1970,"Other Life, Physical, And Social Science Technicians",31.0,11.0,24.19,22.78,25.78,8.17,7.72,8.66
-1980,Occupational Health And Safety Specialists And Technicians,5.0,,6.99,6.39,7.71,,,
+1980,Occupational Health And Safety Specialists And Technicians,5.0,NA,6.99,6.39,7.71,NA,NA,NA
 2001,Substance Abuse And Behavioral Disorder Counselors,16.0,4.0,41.27,36.97,46.7,3.44,3.21,3.71
 2002,"Educational, Guidance, And Career Counselors And Advisors",16.0,17.0,18.18,16.9,19.66,5.54,5.33,5.75
 2003,Marriage And Family Therapists,5.0,8.0,68.85,54.32,93.99,27.92,24.87,31.83
 2004,Mental Health Counselors,14.0,13.0,32.12,29.05,35.92,8.08,7.71,8.49
-2005,Rehabilitation Counselors,3.0,,46.18,36.35,63.29,,,
+2005,Rehabilitation Counselors,3.0,NA,46.18,36.35,63.29,NA,NA,NA
 2006,"Counselors, All Other",40.0,30.0,68.59,63.29,74.85,19.35,18.38,20.43
 2011,"Child, Family, And School Social Workers",3.0,4.0,20.51,17.17,25.45,5.78,5.28,6.39
-2012,Healthcare Social Workers,,3.0,,,,4.77,4.38,5.22
+2012,Healthcare Social Workers,NA,3.0,NA,NA,NA,4.77,4.38,5.22
 2013,Mental Health And Substance Abuse Social Workers,4.0,5.0,46.6,38.18,59.79,13.62,12.34,15.19
 2014,"Social Workers, All Other",42.0,86.0,42.6,39.42,46.33,16.61,16.15,17.11
 2015,Probation Officers And Correctional Treatment Specialists,24.0,7.0,60.63,55.35,67.03,13.23,11.8,15.05
 2016,Social And Human Service Assistants,7.0,9.0,12.1,10.97,13.48,4.54,4.33,4.77
 2025,Other Community And Social Service Specialists,6.0,6.0,15.69,14.08,17.72,6.65,6.18,7.18
 2040,Clergy,54.0,2.0,14.15,13.69,14.64,2.01,1.9,2.15
-2050,"Directors, Religious Activities And Education",1.0,,3.73,3.31,4.28,,,
+2050,"Directors, Religious Activities And Education",1.0,NA,3.73,3.31,4.28,NA,NA,NA
 2060,"Religious Workers, All Other",3.0,3.0,10.64,9.39,12.27,5.55,5.06,6.15
 2100,Lawyers,193.0,38.0,26.61,25.92,27.34,7.73,7.52,7.96
 2110,"Judges, Magistrates, And Other Judicial Workers",7.0,3.0,17.05,15.63,18.76,8.51,7.67,9.56
@@ -145,7 +145,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 2310,Elementary And Middle School Teachers,257.0,226.0,41.02,39.83,42.29,8.82,8.7,8.95
 2320,Secondary School Teachers,40.0,18.0,7.4,7.18,7.63,2.46,2.4,2.53
 2330,Special Education Teachers,5.0,17.0,7.5,6.85,8.3,4.64,4.48,4.8
-2350,Tutors,8.0,,11.02,10.17,12.03,,,
+2350,Tutors,8.0,NA,11.02,10.17,12.03,NA,NA,NA
 2360,Other Teachers And Instructors,49.0,24.0,16.34,15.57,17.18,4.87,4.71,5.04
 2400,"Archivists, Curators, And Museum Technicians",7.0,2.0,18.44,16.45,20.98,3.58,3.3,3.9
 2435,Librarians And Media Collections Specialists,10.0,23.0,25.37,23.04,28.23,13.17,12.59,13.8
@@ -163,7 +163,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 2710,Producers And Directors,30.0,7.0,20.92,19.67,22.34,8.35,7.71,9.1
 2721,Athletes And Sports Competitors,32.0,3.0,89.3,79.3,102.19,47.92,37.14,67.49
 2722,Coaches And Scouts,41.0,7.0,24.24,22.8,25.88,4.73,4.48,5.0
-2723,"Umpires, Referees, And Other Sports Officials",4.0,,16.39,14.57,18.75,,,
+2723,"Umpires, Referees, And Other Sports Officials",4.0,NA,16.39,14.57,18.75,NA,NA,NA
 2740,Dancers And Choreographers,2.0,2.0,27.66,20.83,41.13,14.23,11.7,18.14
 2751,Music Directors And Composers,4.0,1.0,11.21,10.06,12.65,6.37,5.56,7.47
 2752,Musicians And Singers,140.0,19.0,125.81,117.45,135.45,36.24,33.01,40.17
@@ -176,28 +176,28 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 2850,Writers And Authors,61.0,31.0,65.38,61.87,69.32,19.75,18.75,20.86
 2861,Interpreters And Translators,7.0,13.0,31.29,27.46,36.36,18.58,17.1,20.34
 2862,Court Reporters And Simultaneous Captioners,1.0,5.0,33.26,23.6,56.3,17.18,14.91,20.28
-2865,"Media And Communication Workers, All Other",2.0,,13.63,11.22,17.37,,,
+2865,"Media And Communication Workers, All Other",2.0,NA,13.63,11.22,17.37,NA,NA,NA
 2905,"Broadcast, Sound, And Lighting Technicians",46.0,3.0,42.85,40.25,45.82,17.96,15.11,22.13
 2910,Photographers,41.0,14.0,40.22,37.61,43.22,14.24,13.21,15.45
 2920,"Television, Video, And Film Camera Operators And Editors",24.0,3.0,26.0,24.09,28.23,10.42,9.24,11.94
 3000,Chiropractors,25.0,4.0,50.05,45.96,54.94,17.28,15.01,20.38
 3010,Dentists,47.0,2.0,41.35,39.15,43.82,2.81,2.6,3.04
 3030,Dietitians And Nutritionists,5.0,10.0,40.69,33.1,52.81,9.82,9.22,10.51
-3040,Optometrists,3.0,,11.58,10.19,13.42,,,
+3040,Optometrists,3.0,NA,11.58,10.19,13.42,NA,NA,NA
 3050,Pharmacists,37.0,19.0,25.88,24.45,27.49,8.58,8.21,8.97
 3065,Emergency Medicine Physicians,2.0,1.0,17.85,15.03,21.98,17.74,13.88,24.58
 3070,Radiologists,8.0,2.0,43.1,38.33,49.23,40.43,32.26,54.15
 3090,Other Physicians,136.0,34.0,25.16,24.42,25.96,8.55,8.26,8.87
-3100,Surgeons,22.0,,45.2,41.84,49.15,,,
+3100,Surgeons,22.0,NA,45.2,41.84,49.15,NA,NA,NA
 3110,Physician Assistants,7.0,9.0,11.52,10.43,12.86,7.41,7.02,7.84
-3120,Podiatrists,3.0,,40.37,32.53,53.2,,,
+3120,Podiatrists,3.0,NA,40.37,32.53,53.2,NA,NA,NA
 3140,Audiologists,1.0,1.0,56.79,38.48,108.3,6.55,5.6,7.88
 3150,Occupational Therapists,3.0,10.0,19.84,17.19,23.47,6.74,6.43,7.09
 3160,Physical Therapists,19.0,6.0,17.2,16.09,18.46,3.0,2.88,3.13
 3200,Radiation Therapists,1.0,1.0,20.77,15.71,30.63,8.63,7.12,10.95
 3220,Respiratory Therapists,19.0,13.0,47.8,42.87,54.01,15.61,14.5,16.91
-3230,Speech-Language Pathologists,,12.0,,,,6.57,6.26,6.9
-3235,Exercise Physiologists,1.0,,39.39,27.95,66.67,,,
+3230,Speech-Language Pathologists,NA,12.0,NA,NA,NA,6.57,6.26,6.9
+3235,Exercise Physiologists,1.0,NA,39.39,27.95,66.67,NA,NA,NA
 3245,"Therapists, All Other",13.0,23.0,28.65,25.84,32.13,10.21,9.7,10.79
 3250,Veterinarians,22.0,7.0,64.52,58.63,71.73,9.57,9.0,10.22
 3255,Registered Nurses,134.0,399.0,30.0,29.03,31.04,12.37,12.24,12.51
@@ -210,7 +210,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 3321,Cardiovascular Technologists And Technicians,4.0,4.0,16.44,14.04,19.82,15.24,13.41,17.64
 3322,Diagnostic Medical Sonographers,3.0,5.0,13.09,11.37,15.42,5.81,5.41,6.28
 3323,Radiologic Technologists And Technicians,17.0,16.0,21.65,20.2,23.33,9.57,9.1,10.09
-3330,Nuclear Medicine Technologists And Medical Dosimetrists,1.0,,6.16,5.25,7.43,,,
+3330,Nuclear Medicine Technologists And Medical Dosimetrists,1.0,NA,6.16,5.25,7.43,NA,NA,NA
 3401,Emergency Medical Technicians,39.0,21.0,50.92,47.27,55.17,34.02,31.21,37.38
 3402,Paramedics,27.0,17.0,35.65,33.04,38.71,53.48,47.18,61.72
 3421,Pharmacy Technicians,25.0,30.0,26.07,24.01,28.53,9.18,8.84,9.54
@@ -221,12 +221,12 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 3515,Medical Records Specialists,1.0,6.0,4.67,4.01,5.58,3.44,3.28,3.63
 3520,"Opticians, Dispensing",8.0,6.0,47.28,39.79,58.25,10.87,9.88,12.1
 3545,Miscellaneous Health Technologists And Technicians,19.0,14.0,37.27,33.88,41.41,15.68,14.52,17.05
-3550,Other Healthcare Practitioners And Technical Occupations,2.0,,4.9,4.46,5.44,,,
+3550,Other Healthcare Practitioners And Technical Occupations,2.0,NA,4.9,4.46,5.44,NA,NA,NA
 3601,Home Health Aides,10.0,39.0,13.64,12.51,14.99,8.2,7.93,8.48
 3602,Personal Care Aides,121.0,179.0,39.94,38.39,41.61,13.72,13.43,14.03
 3603,Nursing Assistants,50.0,173.0,32.12,30.33,34.14,15.45,15.16,15.76
 3605,Orderlies And Psychiatric Aides,9.0,3.0,25.98,22.99,29.87,8.32,7.42,9.49
-3610,Occupational Therapy Assistants And Aides,,1.0,,,,1.96,1.78,2.18
+3610,Occupational Therapy Assistants And Aides,NA,1.0,NA,NA,NA,1.96,1.78,2.18
 3620,Physical Therapist Assistants And Aides,9.0,8.0,21.05,19.18,23.33,8.86,8.24,9.57
 3630,Massage Therapists,19.0,30.0,50.26,45.28,56.46,18.69,17.55,20.0
 3640,Dental Assistants,1.0,29.0,3.73,3.16,4.54,9.56,9.18,9.96
@@ -242,10 +242,10 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 3725,First-Line Supervisors Of Security Workers,13.0,2.0,25.11,22.83,27.89,8.58,7.41,10.21
 3735,"First-Line Supervisors Of Protective Service Workers, All Other",4.0,3.0,99.98,74.84,150.55,213.83,143.67,417.89
 3740,Firefighters,176.0,9.0,52.75,50.53,55.17,51.48,44.74,60.61
-3801,Bailiffs,1.0,,5.71,4.9,6.85,,,
+3801,Bailiffs,1.0,NA,5.71,4.9,6.85,NA,NA,NA
 3802,Correctional Officers And Jailers,131.0,29.0,54.48,51.89,57.35,29.1,27.07,31.46
 3820,Detectives And Criminal Investigators,41.0,11.0,37.74,35.12,40.78,28.45,25.34,32.44
-3830,Fish And Game Wardens,4.0,,61.28,50.38,78.22,,,
+3830,Fish And Game Wardens,4.0,NA,61.28,50.38,78.22,NA,NA,NA
 3870,Police Officers,342.0,25.0,48.58,47.39,49.84,20.99,19.38,22.89
 3900,Animal Control Workers,2.0,1.0,41.62,31.58,61.04,20.57,16.19,28.2
 3910,Private Detectives And Investigators,17.0,3.0,29.23,26.62,32.42,5.72,5.2,6.35
@@ -271,8 +271,8 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 4230,Maids And Housekeeping Cleaners,42.0,103.0,24.21,22.8,25.8,9.06,8.88,9.24
 4240,Pest Control Workers,42.0,2.0,42.73,39.54,46.49,29.54,22.86,41.74
 4251,Landscaping And Groundskeeping Workers,469.0,12.0,44.37,43.35,45.44,14.75,13.69,15.99
-4252,Tree Trimmers And Pruners,69.0,,78.42,73.68,83.81,,,
-4255,Other Grounds Maintenance Workers,6.0,,31.53,27.39,37.14,,,
+4252,Tree Trimmers And Pruners,69.0,NA,78.42,73.68,83.81,NA,NA,NA
+4255,Other Grounds Maintenance Workers,6.0,NA,31.53,27.39,37.14,NA,NA,NA
 4330,Supervisors Of Personal Care And Service Workers,23.0,13.0,109.85,97.73,125.4,69.9,59.9,83.91
 4340,Animal Trainers,22.0,17.0,99.19,85.71,117.71,42.95,39.06,47.7
 4350,Animal Caretakers,34.0,46.0,39.71,36.93,42.94,16.92,16.28,17.61
@@ -284,7 +284,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 4500,Barbers,52.0,5.0,51.72,47.88,56.23,17.26,15.33,19.73
 4510,"Hairdressers, Hairstylists, And Cosmetologists",31.0,129.0,46.69,42.82,51.33,17.81,17.28,18.36
 4521,Manicurists And Pedicurists,15.0,10.0,25.55,23.32,28.25,4.18,3.99,4.4
-4522,Skincare Specialists,,14.0,,,,12.23,11.39,13.19
+4522,Skincare Specialists,NA,14.0,NA,NA,NA,12.23,11.39,13.19
 4525,Other Personal Appearance Workers,1.0,3.0,48.54,31.35,107.47,11.36,9.77,13.58
 4530,"Baggage Porters, Bellhops, And Concierges",26.0,5.0,39.2,35.47,43.81,14.46,12.77,16.67
 4540,Tour And Travel Guides,16.0,1.0,39.3,35.73,43.66,2.38,2.17,2.64
@@ -307,7 +307,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 4850,"Sales Representatives, Wholesale And Manufacturing",216.0,32.0,25.21,24.68,25.75,9.1,8.79,9.43
 4900,"Models, Demonstrators, And Product Promoters",3.0,6.0,25.8,21.26,32.79,25.02,21.99,29.01
 4920,Real Estate Brokers And Sales Agents,186.0,72.0,45.47,43.85,47.21,13.28,12.92,13.66
-4930,Sales Engineers,4.0,,8.66,7.9,9.59,,,
+4930,Sales Engineers,4.0,NA,8.66,7.9,9.59,NA,NA,NA
 4940,Telemarketers,10.0,7.0,136.15,106.72,187.99,52.19,43.07,66.21
 4950,"Door-To-Door Sales Workers, News And Street Vendors, And Related Workers",9.0,4.0,13.56,12.42,14.94,7.44,6.75,8.28
 4965,"Sales And Related Workers, All Other",39.0,8.0,17.7,16.81,18.69,3.11,2.98,3.26
@@ -317,7 +317,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 5100,Bill And Account Collectors,19.0,8.0,66.36,57.51,78.44,9.29,8.56,10.15
 5110,Billing And Posting Clerks,8.0,22.0,14.39,13.08,15.99,5.36,5.2,5.52
 5120,"Bookkeeping, Accounting, And Auditing Clerks",41.0,76.0,24.88,23.58,26.33,7.0,6.87,7.14
-5130,Gambling Cage Workers,,1.0,,,,10.88,8.93,13.94
+5130,Gambling Cage Workers,NA,1.0,NA,NA,NA,10.88,8.93,13.94
 5140,Payroll And Timekeeping Clerks,3.0,6.0,12.15,10.38,14.66,4.05,3.84,4.28
 5150,Procurement Clerks,4.0,2.0,20.43,17.51,24.52,9.45,8.24,11.06
 5160,Tellers,9.0,20.0,23.46,21.1,26.42,10.73,10.22,11.3
@@ -336,7 +336,7 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 5400,Receptionists And Information Clerks,5.0,71.0,3.21,3.03,3.42,6.41,6.3,6.52
 5410,Reservation And Transportation Ticket Agents And Travel Clerks,9.0,7.0,13.84,12.61,15.34,11.45,10.41,12.71
 5420,"Information And Record Clerks, All Other",5.0,8.0,20.6,17.93,24.19,11.23,10.43,12.17
-5500,Cargo And Freight Agents,1.0,,6.04,5.06,7.5,,,
+5500,Cargo And Freight Agents,1.0,NA,6.04,5.06,7.5,NA,NA,NA
 5510,Couriers And Messengers,112.0,12.0,24.73,23.83,25.69,7.14,6.72,7.63
 5521,Public Safety Telecommunicators,14.0,9.0,49.33,43.9,56.28,13.77,12.65,15.12
 5522,"Dispatchers, Except Police, Fire, And Ambulance",27.0,8.0,26.67,24.91,28.71,7.36,6.83,7.98
@@ -348,142 +348,142 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 5610,"Shipping, Receiving, And Inventory Clerks",84.0,8.0,22.63,21.81,23.5,3.67,3.47,3.9
 5630,"Weighers, Measurers, Checkers, And Samplers, Recordkeeping",5.0,1.0,14.32,12.77,16.29,2.93,2.62,3.33
 5710,Executive Secretaries And Executive Administrative Assistants,6.0,18.0,32.98,27.87,40.39,7.11,6.78,7.47
-5720,Legal Secretaries And Administrative Assistants,,20.0,,,,41.94,38.04,46.73
+5720,Legal Secretaries And Administrative Assistants,NA,20.0,NA,NA,NA,41.94,38.04,46.73
 5730,Medical Secretaries And Administrative Assistants,1.0,22.0,12.03,9.82,15.51,19.69,18.47,21.08
 5740,"Secretaries And Administrative Assistants, Except Legal, Medical, And Executive",15.0,173.0,10.42,9.83,11.08,9.06,8.91,9.21
 5810,Data Entry Keyers,11.0,9.0,14.67,13.5,16.06,4.2,4.02,4.4
 5840,Insurance Claims And Policy Processing Clerks,14.0,13.0,31.47,28.33,35.38,6.17,5.91,6.47
 5850,"Mail Clerks And Mail Machine Operators, Except Postal Service",6.0,3.0,20.4,18.02,23.52,10.84,9.53,12.56
 5860,"Office Clerks, General",50.0,88.0,21.18,20.15,22.31,8.41,8.22,8.61
-5900,"Office Machine Operators, Except Computer",4.0,,36.85,30.98,45.48,,,
-5910,Proofreaders And Copy Markers,,1.0,,,,14.27,11.45,18.92
-5920,Statistical Assistants,1.0,,5.9,4.93,7.34,,,
+5900,"Office Machine Operators, Except Computer",4.0,NA,36.85,30.98,45.48,NA,NA,NA
+5910,Proofreaders And Copy Markers,NA,1.0,NA,NA,NA,14.27,11.45,18.92
+5920,Statistical Assistants,1.0,NA,5.9,4.93,7.34,NA,NA,NA
 5940,"Office And Administrative Support Workers, All Other",60.0,34.0,43.7,41.3,46.39,8.2,7.92,8.51
-6005,"First-Line Supervisors Of Farming, Fishing, And Forestry Workers",19.0,,48.29,43.63,54.06,,,
+6005,"First-Line Supervisors Of Farming, Fishing, And Forestry Workers",19.0,NA,48.29,43.63,54.06,NA,NA,NA
 6010,Agricultural Inspectors,5.0,3.0,70.61,55.6,96.71,66.7,50.01,100.11
 6020,Animal Breeders,4.0,3.0,71.83,53.2,110.54,116.55,88.37,171.13
-6040,"Graders And Sorters, Agricultural Products",1.0,,5.99,5.07,7.3,,,
+6040,"Graders And Sorters, Agricultural Products",1.0,NA,5.99,5.07,7.3,NA,NA,NA
 6050,Miscellaneous Agricultural Workers,176.0,14.0,34.08,32.96,35.29,7.85,7.42,8.33
 6115,Fishing And Hunting Workers,61.0,2.0,207.65,183.9,238.44,115.27,70.61,313.66
-6120,Forest And Conservation Workers,12.0,,68.63,58.85,82.3,,,
+6120,Forest And Conservation Workers,12.0,NA,68.63,58.85,82.3,NA,NA,NA
 6130,Logging Workers,66.0,1.0,146.25,132.87,162.62,33.32,22.78,62.0
 6200,First-Line Supervisors Of Construction Trades And Extraction Workers,468.0,14.0,74.45,72.52,76.49,47.0,39.93,57.1
-6210,Boilermakers,21.0,,136.59,114.57,169.09,,,
+6210,Boilermakers,21.0,NA,136.59,114.57,169.09,NA,NA,NA
 6220,"Brickmasons, Blockmasons, And Stonemasons",112.0,1.0,92.09,85.88,99.28,88.57,49.35,431.39
 6230,Carpenters,857.0,8.0,74.92,73.28,76.65,25.31,22.06,29.68
-6240,"Carpet, Floor, And Tile Installers And Finishers",101.0,,88.85,83.55,94.86,,,
-6250,"Cement Masons, Concrete Finishers, And Terrazzo Workers",52.0,,100.85,91.85,111.8,,,
+6240,"Carpet, Floor, And Tile Installers And Finishers",101.0,NA,88.85,83.55,94.86,NA,NA,NA
+6250,"Cement Masons, Concrete Finishers, And Terrazzo Workers",52.0,NA,100.85,91.85,111.8,NA,NA,NA
 6260,Construction Laborers,1748.0,25.0,95.98,94.21,97.81,30.81,28.53,33.5
 6305,Construction Equipment Operators,332.0,3.0,86.01,82.78,89.51,36.92,29.42,49.55
 6330,"Drywall Installers, Ceiling Tile Installers, And Tapers",47.0,1.0,38.24,35.72,41.15,24.05,17.82,36.99
 6355,Electricians,538.0,3.0,56.0,54.65,57.42,10.11,8.91,11.69
 6360,Glaziers,28.0,1.0,56.61,51.55,62.77,198.41,115.45,705.28
-6400,Insulation Workers,19.0,,47.07,41.75,53.94,,,
+6400,Insulation Workers,19.0,NA,47.07,41.75,53.94,NA,NA,NA
 6410,Painters And Paperhangers,244.0,14.0,47.83,46.27,49.5,24.88,21.91,28.79
-6441,Pipelayers,20.0,,42.36,38.45,47.16,,,
+6441,Pipelayers,20.0,NA,42.36,38.45,47.16,NA,NA,NA
 6442,"Plumbers, Pipefitters, And Steamfitters",329.0,6.0,52.67,51.23,54.2,49.89,40.52,64.92
-6460,Plasterers And Stucco Masons,1.0,,4.21,3.67,4.92,,,
-6515,Roofers,163.0,,81.39,76.5,86.95,,,
+6460,Plasterers And Stucco Masons,1.0,NA,4.21,3.67,4.92,NA,NA,NA
+6515,Roofers,163.0,NA,81.39,76.5,86.95,NA,NA,NA
 6520,Sheet Metal Workers,70.0,1.0,51.01,47.91,54.54,13.84,11.07,18.46
-6530,Structural Iron And Steel Workers,65.0,,103.77,96.06,112.82,,,
+6530,Structural Iron And Steel Workers,65.0,NA,103.77,96.06,112.82,NA,NA,NA
 6540,Solar Photovoltaic Installers,10.0,1.0,41.42,35.41,49.88,81.97,49.11,247.63
-6600,"Helpers, Construction Trades",10.0,,21.98,19.24,25.65,,,
-6660,Construction And Building Inspectors,28.0,,28.32,26.45,30.47,,,
-6700,Elevator And Escalator Installers And Repairers,10.0,,30.96,27.43,35.52,,,
-6710,Fence Erectors,13.0,,54.44,47.38,63.98,,,
-6720,Hazardous Materials Removal Workers,7.0,,28.79,25.16,33.65,,,
+6600,"Helpers, Construction Trades",10.0,NA,21.98,19.24,25.65,NA,NA,NA
+6660,Construction And Building Inspectors,28.0,NA,28.32,26.45,30.47,NA,NA,NA
+6700,Elevator And Escalator Installers And Repairers,10.0,NA,30.96,27.43,35.52,NA,NA,NA
+6710,Fence Erectors,13.0,NA,54.44,47.38,63.98,NA,NA,NA
+6720,Hazardous Materials Removal Workers,7.0,NA,28.79,25.16,33.65,NA,NA,NA
 6730,Highway Maintenance Workers,43.0,1.0,55.45,51.79,59.67,32.97,23.66,54.34
-6740,Rail-Track Laying And Maintenance Equipment Operators,2.0,,23.17,18.96,29.81,,,
-6750,Septic Tank Servicers And Sewer Pipe Cleaners,1.0,,9.67,8.01,12.22,,,
-6765,Miscellaneous Construction And Related Workers,9.0,,21.81,19.33,25.02,,,
-6821,"Excavating And Loading Machine And Dragline Operators, Surface Mining",4.0,,79.27,62.67,107.84,,,
-6825,"Earth Drillers, Except Oil And Gas",25.0,,112.25,98.49,130.47,,,
-6835,"Explosives Workers, Ordnance Handling Experts, And Blasters",7.0,,76.96,59.24,109.79,,,
-6850,Underground Mining Machine Operators,18.0,,39.29,35.31,44.28,,,
-6920,"Roustabouts, Oil And Gas",2.0,,21.87,17.31,29.7,,,
+6740,Rail-Track Laying And Maintenance Equipment Operators,2.0,NA,23.17,18.96,29.81,NA,NA,NA
+6750,Septic Tank Servicers And Sewer Pipe Cleaners,1.0,NA,9.67,8.01,12.22,NA,NA,NA
+6765,Miscellaneous Construction And Related Workers,9.0,NA,21.81,19.33,25.02,NA,NA,NA
+6821,"Excavating And Loading Machine And Dragline Operators, Surface Mining",4.0,NA,79.27,62.67,107.84,NA,NA,NA
+6825,"Earth Drillers, Except Oil And Gas",25.0,NA,112.25,98.49,130.47,NA,NA,NA
+6835,"Explosives Workers, Ordnance Handling Experts, And Blasters",7.0,NA,76.96,59.24,109.79,NA,NA,NA
+6850,Underground Mining Machine Operators,18.0,NA,39.29,35.31,44.28,NA,NA,NA
+6920,"Roustabouts, Oil And Gas",2.0,NA,21.87,17.31,29.7,NA,NA,NA
 6950,Other Extraction Workers,120.0,2.0,201.37,180.85,227.14,102.3,68.77,199.64
 7000,"First-Line Supervisors Of Mechanics, Installers, And Repairers",109.0,3.0,45.78,43.69,48.08,15.83,13.61,18.93
 7010,"Computer, Automated Teller, And Office Machine Repairers",102.0,7.0,84.68,79.68,90.35,50.17,41.95,62.4
-7020,Radio And Telecommunications Equipment Installers And Repairers,83.0,,62.27,58.45,66.64,,,
-7030,Avionics Technicians,7.0,,41.97,34.93,52.57,,,
-7040,"Electric Motor, Power Tool, And Related Repairers",5.0,,23.38,20.33,27.51,,,
-7050,"Electrical And Electronics Installers And Repairers, Transportation Equipment",2.0,,516.8,269.52,6262.49,,,
-7110,"Electronic Equipment Installers And Repairers, Motor Vehicles",5.0,,83.24,61.53,128.58,,,
-7130,Security And Fire Alarm Systems Installers,23.0,,41.16,37.74,45.26,,,
+7020,Radio And Telecommunications Equipment Installers And Repairers,83.0,NA,62.27,58.45,66.64,NA,NA,NA
+7030,Avionics Technicians,7.0,NA,41.97,34.93,52.57,NA,NA,NA
+7040,"Electric Motor, Power Tool, And Related Repairers",5.0,NA,23.38,20.33,27.51,NA,NA,NA
+7050,"Electrical And Electronics Installers And Repairers, Transportation Equipment",2.0,NA,516.8,269.52,6262.49,NA,NA,NA
+7110,"Electronic Equipment Installers And Repairers, Motor Vehicles",5.0,NA,83.24,61.53,128.58,NA,NA,NA
+7130,Security And Fire Alarm Systems Installers,23.0,NA,41.16,37.74,45.26,NA,NA,NA
 7140,Aircraft Mechanics And Service Technicians,81.0,3.0,51.13,48.09,54.58,38.57,31.2,50.47
 7150,Automotive Body And Related Repairers,88.0,2.0,73.53,69.02,78.66,61.16,43.35,103.84
-7160,Automotive Glass Installers And Repairers,3.0,,15.21,13.07,18.19,,,
+7160,Automotive Glass Installers And Repairers,3.0,NA,15.21,13.07,18.19,NA,NA,NA
 7200,Automotive Service Technicians And Mechanics,718.0,4.0,83.38,81.64,85.19,19.3,16.69,22.87
-7210,Bus And Truck Mechanics And Diesel Engine Specialists,179.0,,56.66,54.47,59.04,,,
+7210,Bus And Truck Mechanics And Diesel Engine Specialists,179.0,NA,56.66,54.47,59.04,NA,NA,NA
 7220,Heavy Vehicle And Mobile Equipment Service Technicians And Mechanics,82.0,1.0,55.77,53.07,58.75,29.0,20.63,48.83
-7240,Small Engine Mechanics,36.0,,82.66,74.54,92.76,,,
+7240,Small Engine Mechanics,36.0,NA,82.66,74.54,92.76,NA,NA,NA
 7260,"Miscellaneous Vehicle And Mobile Equipment Mechanics, Installers, And Repairers",28.0,2.0,28.45,26.57,30.61,64.16,45.43,109.21
 7300,Control And Valve Installers And Repairers,17.0,1.0,61.61,54.3,71.19,85.32,53.99,203.39
 7315,"Heating, Air Conditioning, And Refrigeration Mechanics And Installers",252.0,1.0,52.99,51.33,54.77,14.35,11.17,20.06
-7320,Home Appliance Repairers,13.0,,31.51,27.96,36.09,,,
-7330,Industrial And Refractory Machinery Mechanics,200.0,,56.44,54.58,58.43,,,
+7320,Home Appliance Repairers,13.0,NA,31.51,27.96,36.09,NA,NA,NA
+7330,Industrial And Refractory Machinery Mechanics,200.0,NA,56.44,54.58,58.43,NA,NA,NA
 7340,"Maintenance And Repair Workers, General",221.0,4.0,27.25,26.65,27.87,12.39,10.87,14.4
 7350,"Maintenance Workers, Machinery",2.0,1.0,8.94,7.74,10.59,141.84,84.38,444.78
 7360,Millwrights,47.0,1.0,107.88,98.0,119.96,161.29,90.99,709.11
 7410,Electrical Power-Line Installers And Repairers,64.0,1.0,47.86,45.15,50.92,51.92,34.85,101.8
 7420,Telecommunications Line Installers And Repairers,57.0,1.0,52.7,48.8,57.28,18.67,14.36,26.67
-7430,Precision Instrument And Equipment Repairers,23.0,,39.03,35.58,43.22,,,
-7440,Wind Turbine Service Technicians,5.0,,68.79,55.78,89.69,,,
-7510,"Coin, Vending, And Amusement Machine Servicers And Repairers",10.0,,37.58,32.97,43.67,,,
+7430,Precision Instrument And Equipment Repairers,23.0,NA,39.03,35.58,43.22,NA,NA,NA
+7440,Wind Turbine Service Technicians,5.0,NA,68.79,55.78,89.69,NA,NA,NA
+7510,"Coin, Vending, And Amusement Machine Servicers And Repairers",10.0,NA,37.58,32.97,43.67,NA,NA,NA
 7520,Commercial Divers,4.0,1.0,102.12,73.6,166.73,inf,399.66,-399.66
-7540,Locksmiths And Safe Repairers,10.0,,34.84,30.86,40.0,,,
-7550,Manufactured Building And Mobile Home Installers,1.0,,30.43,21.63,51.3,,,
-7560,Riggers,10.0,,80.21,66.33,101.44,,,
-7610,"Helpers--Installation, Maintenance, And Repair Workers",2.0,,8.18,7.19,9.49,,,
-7640,"Other Installation, Maintenance, And Repair Workers",61.0,,30.5,28.87,32.32,,,
+7540,Locksmiths And Safe Repairers,10.0,NA,34.84,30.86,40.0,NA,NA,NA
+7550,Manufactured Building And Mobile Home Installers,1.0,NA,30.43,21.63,51.3,NA,NA,NA
+7560,Riggers,10.0,NA,80.21,66.33,101.44,NA,NA,NA
+7610,"Helpers--Installation, Maintenance, And Repair Workers",2.0,NA,8.18,7.19,9.49,NA,NA,NA
+7640,"Other Installation, Maintenance, And Repair Workers",61.0,NA,30.5,28.87,32.32,NA,NA,NA
 7700,First-Line Supervisors Of Production And Operating Workers,237.0,13.0,37.87,36.83,38.96,7.06,6.73,7.42
-7710,"Aircraft Structure, Surfaces, Rigging, And Systems Assemblers",,1.0,,,,79.81,45.65,317.16
+7710,"Aircraft Structure, Surfaces, Rigging, And Systems Assemblers",NA,1.0,NA,NA,NA,79.81,45.65,317.16
 7720,"Electrical, Electronics, And Electromechanical Assemblers",9.0,1.0,12.86,11.8,14.13,1.82,1.66,2.02
-7730,Engine And Other Machine Assemblers,3.0,,23.99,20.42,29.08,,,
-7740,Structural Metal Fabricators And Fitters,42.0,,163.28,144.01,188.52,,,
+7730,Engine And Other Machine Assemblers,3.0,NA,23.99,20.42,29.08,NA,NA,NA
+7740,Structural Metal Fabricators And Fitters,42.0,NA,163.28,144.01,188.52,NA,NA,NA
 7750,Other Assemblers And Fabricators,261.0,37.0,40.16,39.14,41.23,9.96,9.59,10.36
 7800,Bakers,19.0,15.0,21.98,20.42,23.8,9.46,9.01,9.96
 7810,"Butchers And Other Meat, Poultry, And Fish Processing Workers",73.0,3.0,40.68,38.66,42.92,5.92,5.33,6.65
-7830,"Food And Tobacco Roasting, Baking, And Drying Machine Operators And Tenders",3.0,,32.57,26.36,42.61,,,
+7830,"Food And Tobacco Roasting, Baking, And Drying Machine Operators And Tenders",3.0,NA,32.57,26.36,42.61,NA,NA,NA
 7840,Food Batchmakers,12.0,7.0,39.59,35.25,45.16,12.14,11.14,13.34
-7850,Food Cooking Machine Operators And Tenders,12.0,,161.4,126.29,223.56,,,
+7850,Food Cooking Machine Operators And Tenders,12.0,NA,161.4,126.29,223.56,NA,NA,NA
 7855,"Food Processing Workers, All Other",30.0,2.0,31.93,29.83,34.36,3.91,3.56,4.34
-7905,Computer Numerically Controlled Tool Operators And Programmers,28.0,,36.4,33.48,39.87,,,
-7925,"Forming Machine Setters, Operators, And Tenders, Metal And Plastic",5.0,,22.54,19.67,26.39,,,
+7905,Computer Numerically Controlled Tool Operators And Programmers,28.0,NA,36.4,33.48,39.87,NA,NA,NA
+7925,"Forming Machine Setters, Operators, And Tenders, Metal And Plastic",5.0,NA,22.54,19.67,26.39,NA,NA,NA
 7950,"Cutting, Punching, And Press Machine Setters, Operators, And Tenders, Metal And Plastic",21.0,1.0,39.91,36.83,43.55,10.03,8.18,12.95
-8000,"Grinding, Lapping, Polishing, And Buffing Machine Tool Setters, Operators, And Tenders, Metal And Plastic",11.0,,33.58,30.08,38.01,,,
+8000,"Grinding, Lapping, Polishing, And Buffing Machine Tool Setters, Operators, And Tenders, Metal And Plastic",11.0,NA,33.58,30.08,38.01,NA,NA,NA
 8030,Machinists,314.0,6.0,96.16,92.84,99.71,33.72,29.24,39.84
-8040,"Metal Furnace Operators, Tenders, Pourers, And Casters",2.0,,10.16,8.76,12.08,,,
-8060,"Model Makers And Patternmakers, Metal And Plastic",4.0,,92.31,71.83,129.14,,,
+8040,"Metal Furnace Operators, Tenders, Pourers, And Casters",2.0,NA,10.16,8.76,12.08,NA,NA,NA
+8060,"Model Makers And Patternmakers, Metal And Plastic",4.0,NA,92.31,71.83,129.14,NA,NA,NA
 8100,"Molders And Molding Machine Setters, Operators, And Tenders, Metal And Plastic",24.0,2.0,94.65,83.85,108.65,38.17,29.84,52.95
-8130,Tool And Die Makers,49.0,,98.5,89.6,109.37,,,
+8130,Tool And Die Makers,49.0,NA,98.5,89.6,109.37,NA,NA,NA
 8140,"Welding, Soldering, And Brazing Workers",470.0,10.0,84.12,81.8,86.59,31.76,27.93,36.8
 8225,Other Metal Workers And Plastic Workers,66.0,2.0,22.47,21.44,23.6,2.66,2.46,2.89
-8250,Prepress Technicians And Workers,6.0,,67.22,56.43,83.12,,,
+8250,Prepress Technicians And Workers,6.0,NA,67.22,56.43,83.12,NA,NA,NA
 8255,Printing Press Operators,90.0,4.0,85.42,79.66,92.07,13.53,12.13,15.29
 8256,Print Binding And Finishing Workers,2.0,1.0,27.77,21.41,39.52,24.17,19.12,32.82
 8300,Laundry And Dry-Cleaning Workers,17.0,2.0,41.73,37.53,46.99,2.22,2.08,2.38
-8310,"Pressers, Textile, Garment, And Related Materials",1.0,,9.6,7.93,12.16,,,
+8310,"Pressers, Textile, Garment, And Related Materials",1.0,NA,9.6,7.93,12.16,NA,NA,NA
 8320,Sewing Machine Operators,12.0,21.0,35.8,31.96,40.7,23.92,22.06,26.11
 8335,Shoe And Leather Workers,5.0,2.0,67.11,54.46,87.4,50.9,36.91,81.98
 8350,"Tailors, Dressmakers, And Sewers",3.0,6.0,20.69,17.34,25.66,11.94,10.88,13.23
-8365,"Textile Machine Setters, Operators, And Tenders",5.0,,60.89,48.85,80.82,,,
+8365,"Textile Machine Setters, Operators, And Tenders",5.0,NA,60.89,48.85,80.82,NA,NA,NA
 8450,Upholsterers,13.0,1.0,55.61,48.45,65.25,23.27,18.66,30.92
 8465,"Other Textile, Apparel, And Furnishings Workers",6.0,1.0,58.07,47.71,74.19,16.52,13.2,22.08
 8500,Cabinetmakers And Bench Carpenters,27.0,2.0,53.09,47.78,59.74,68.24,49.05,112.06
 8510,Furniture Finishers,5.0,1.0,93.01,71.08,134.5,25.36,16.97,50.13
-8530,"Sawing Machine Setters, Operators, And Tenders, Wood",13.0,,60.48,53.35,69.82,,,
+8530,"Sawing Machine Setters, Operators, And Tenders, Wood",13.0,NA,60.48,53.35,69.82,NA,NA,NA
 8540,"Woodworking Machine Setters, Operators, And Tenders, Except Sawing",6.0,1.0,51.62,42.51,65.7,26.3,18.98,42.8
 8555,Other Woodworkers,24.0,1.0,92.13,82.28,104.66,24.75,17.99,39.62
-8600,"Power Plant Operators, Distributors, And Dispatchers",22.0,,52.34,47.47,58.32,,,
-8610,Stationary Engineers And Boiler Operators,33.0,,36.9,34.23,40.02,,,
-8620,Water And Wastewater Treatment Plant And System Operators,37.0,,35.47,33.4,37.82,,,
+8600,"Power Plant Operators, Distributors, And Dispatchers",22.0,NA,52.34,47.47,58.32,NA,NA,NA
+8610,Stationary Engineers And Boiler Operators,33.0,NA,36.9,34.23,40.02,NA,NA,NA
+8620,Water And Wastewater Treatment Plant And System Operators,37.0,NA,35.47,33.4,37.82,NA,NA,NA
 8630,Miscellaneous Plant And System Operators,16.0,1.0,37.47,34.26,41.35,36.26,24.67,68.36
-8640,"Chemical Processing Machine Setters, Operators, And Tenders",29.0,,43.86,40.2,48.26,,,
-8650,"Crushing, Grinding, Polishing, Mixing, And Blending Workers",20.0,,29.78,27.44,32.55,,,
-8710,Cutting Workers,8.0,,17.65,16.11,19.52,,,
-8720,"Extruding, Forming, Pressing, And Compacting Machine Setters, Operators, And Tenders",7.0,,33.59,28.92,40.06,,,
-8730,"Furnace, Kiln, Oven, Drier, And Kettle Operators And Tenders",8.0,,77.26,63.65,98.28,,,
+8640,"Chemical Processing Machine Setters, Operators, And Tenders",29.0,NA,43.86,40.2,48.26,NA,NA,NA
+8650,"Crushing, Grinding, Polishing, Mixing, And Blending Workers",20.0,NA,29.78,27.44,32.55,NA,NA,NA
+8710,Cutting Workers,8.0,NA,17.65,16.11,19.52,NA,NA,NA
+8720,"Extruding, Forming, Pressing, And Compacting Machine Setters, Operators, And Tenders",7.0,NA,33.59,28.92,40.06,NA,NA,NA
+8730,"Furnace, Kiln, Oven, Drier, And Kettle Operators And Tenders",8.0,NA,77.26,63.65,98.28,NA,NA,NA
 8740,"Inspectors, Testers, Sorters, Samplers, And Weighers",136.0,23.0,25.93,25.21,26.69,7.27,7.0,7.56
 8750,Jewelers And Precious Stone And Metal Workers,12.0,8.0,53.49,47.97,60.44,42.25,36.59,49.97
 8760,Dental And Ophthalmic Laboratory Technicians And Medical Appliance Technicians,19.0,8.0,48.32,43.49,54.35,17.36,15.87,19.16
@@ -491,11 +491,11 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 8810,Painting Workers,36.0,3.0,28.24,26.66,30.02,13.9,12.24,16.07
 8830,Photographic Process Workers And Processing Machine Operators,4.0,3.0,19.13,16.58,22.59,25.76,21.36,32.45
 8865,Other Production Equipment Operators And Tenders,370.0,47.0,4073.1,3168.71,5699.92,3972.95,2293.56,14836.46
-8910,Etchers And Engravers,2.0,,33.46,26.42,45.62,,,
+8910,Etchers And Engravers,2.0,NA,33.46,26.42,45.62,NA,NA,NA
 8920,"Molders, Shapers, And Casters, Except Metal And Plastic",11.0,1.0,48.85,42.56,57.3,20.25,14.93,31.46
-8930,"Paper Goods Machine Setters, Operators, And Tenders",9.0,,102.42,82.69,134.53,,,
-8940,Tire Builders,6.0,,53.17,43.97,67.25,,,
-8950,Helpers--Production Workers,3.0,,6.57,5.93,7.37,,,
+8930,"Paper Goods Machine Setters, Operators, And Tenders",9.0,NA,102.42,82.69,134.53,NA,NA,NA
+8940,Tire Builders,6.0,NA,53.17,43.97,67.25,NA,NA,NA
+8950,Helpers--Production Workers,3.0,NA,6.57,5.93,7.37,NA,NA,NA
 9005,Supervisors Of Transportation And Material Moving Workers,39.0,7.0,16.49,15.68,17.38,8.45,7.73,9.31
 9030,Aircraft Pilots And Flight Engineers,61.0,2.0,34.43,32.96,36.04,18.3,15.37,22.62
 9040,Air Traffic Controllers And Airfield Operations Specialists,15.0,1.0,53.37,47.07,61.6,14.37,11.02,20.61
@@ -507,22 +507,22 @@ census_code,description,men_suic,women_suic,rate_men,lower_bound_rate_men,upper_
 9141,Shuttle Drivers And Chauffeurs,31.0,4.0,39.82,36.36,44.01,26.59,21.96,33.68
 9142,Taxi Drivers,56.0,7.0,14.74,14.13,15.4,10.42,9.61,11.38
 9150,"Motor Vehicle Operators, All Other",3.0,1.0,3.44,3.22,3.7,4.58,4.08,5.23
-9210,Locomotive Engineers And Operators,28.0,,67.53,61.73,74.54,,,
-9240,Railroad Conductors And Yardmasters,23.0,,52.77,47.73,59.0,,,
+9210,Locomotive Engineers And Operators,28.0,NA,67.53,61.73,74.54,NA,NA,NA
+9240,Railroad Conductors And Yardmasters,23.0,NA,52.77,47.73,59.0,NA,NA,NA
 9265,Other Rail Transportation Workers,16.0,1.0,82.36,72.77,94.87,44.5,29.97,86.45
 9300,Sailors And Marine Oilers,20.0,3.0,89.08,75.58,108.45,155.2,98.07,371.73
-9310,Ship And Boat Captains And Operators,32.0,,88.3,79.7,98.97,,,
-9350,Parking Attendants,5.0,,9.61,8.59,10.9,,,
+9310,Ship And Boat Captains And Operators,32.0,NA,88.3,79.7,98.97,NA,NA,NA
+9350,Parking Attendants,5.0,NA,9.61,8.59,10.9,NA,NA,NA
 9365,Transportation Service Attendants,21.0,2.0,21.95,20.5,23.62,12.58,10.81,15.04
-9410,Transportation Inspectors,7.0,,21.97,19.49,25.16,,,
+9410,Transportation Inspectors,7.0,NA,21.97,19.49,25.16,NA,NA,NA
 9415,Passenger Attendants,1.0,2.0,7.95,6.5,10.23,10.45,8.79,12.87
-9430,Other Transportation Workers,8.0,,23.6,20.64,27.53,,,
+9430,Other Transportation Workers,8.0,NA,23.6,20.64,27.53,NA,NA,NA
 9510,Crane And Tower Operators,51.0,1.0,78.5,72.96,84.94,53.5,31.52,176.83
-9570,"Conveyor, Dredge, And Hoist And Winch Operators",2.0,,9.01,7.85,10.57,,,
+9570,"Conveyor, Dredge, And Hoist And Winch Operators",2.0,NA,9.01,7.85,10.57,NA,NA,NA
 9600,Industrial Truck And Tractor Operators,208.0,12.0,33.62,32.59,34.71,18.22,16.68,20.06
 9610,Cleaners Of Vehicles And Equipment,70.0,7.0,22.39,21.46,23.39,7.96,7.32,8.72
 9620,"Laborers And Freight, Stock, And Material Movers, Hand",1517.0,148.0,77.35,76.03,78.73,24.16,23.47,24.89
 9640,"Packers And Packagers, Hand",32.0,10.0,12.97,12.35,13.64,3.26,3.12,3.41
 9645,Stockers And Order Fillers,199.0,29.0,17.33,16.95,17.73,4.4,4.28,4.53
-9650,Pumping Station Operators,15.0,,58.87,51.36,68.93,,,
-9720,Refuse And Recyclable Material Collectors,29.0,,28.93,26.95,31.21,,,
+9650,Pumping Station Operators,15.0,NA,58.87,51.36,68.93,NA,NA,NA
+9720,Refuse And Recyclable Material Collectors,29.0,NA,28.93,26.95,31.21,NA,NA,NA
