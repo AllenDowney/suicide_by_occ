@@ -1,4 +1,4 @@
-from typing import Dict, Generator
+from typing import Dict, Iterator
 import csv
 import os
 
@@ -23,7 +23,7 @@ For the 2000 data, we only need educ x sex x age, so this will be a lot simpler.
 other script, but I split them up for sake of clarity.
 """
 
-def read_a_line_MCOD(f_name: str) -> Generator[Dict[str,str]]:  # not sure if this type-annotation is correct
+def read_a_line_MCOD(f_name: str) -> Iterator[Dict[str,str]]:  # fixed type annotation
     """read lines from a CDC MCOD fixed-width file; select certain fields"""
     with open(f_name, 'r') as file:
         for line in file:

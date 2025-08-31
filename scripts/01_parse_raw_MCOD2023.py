@@ -1,4 +1,4 @@
-from typing import Dict, Generator
+from typing import Dict, Iterator
 import csv
 import os
 
@@ -31,7 +31,7 @@ and position ranges will have end-point extended by 1 (given Python's exclusive 
 though the ending index number will stay the same as above (given Python's zero-based-indexing, again) ;
 """
 
-def read_a_line_MCOD(f_name: str) -> Generator[Dict[str,str]]:  # not sure if this type-annotation is correct
+def read_a_line_MCOD(f_name: str) -> Iterator[Dict[str,str]]:  # fixed type annotation
     """read lines from a CDC MCOD fixed-width file; select certain fields"""
     with open(f_name, 'r') as file:
         for line in file:
